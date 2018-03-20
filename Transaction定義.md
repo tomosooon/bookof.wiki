@@ -1,5 +1,8 @@
 チェーンにどういう情報を保存するか
 
+isbnは13で一旦共通化する。10ケタで入力されたときは自動変換
+http://maehrm.hatenablog.com/entry/20141225/p1
+
 - 種類
   - register
   - request
