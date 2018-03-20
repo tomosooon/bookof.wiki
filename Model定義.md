@@ -21,11 +21,19 @@
   - message (text)
   - isbn (string)
   - user (User)
+  - createdAt (timestamp)
 - User
   - email
   - Reviews ([Review])
   - bookMaterials ([BookMaterial])
 - Request
-  - Book (Book)
+  - book (Book) いつから借りたいのか
+  - user (User)
+  - fromWhen (timestamp)
+  - createdAt (timestamp)
 
+
+
+モデル図
+- https://www.dropbox.com/s/ph1hesr7o2fqy47/IMG_0147.JPG?dl=0
 
