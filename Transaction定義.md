@@ -24,7 +24,7 @@ http://maehrm.hatenablog.com/entry/20141225/p1
     - uuid : 本のuuid（string）
   - request
     - isbn
-    - fromDate : いつから（date）
+    - from_date : いつから（date）
     - uuid : requestのuuid(string)
   - accept
     - isbn
