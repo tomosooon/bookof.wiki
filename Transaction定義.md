@@ -25,9 +25,9 @@
   - accept
     - isbn
     - request_index
-    - receiver (受信者のアドレス) ⇒ これはメールアドレスとする  
+    - recipient (受信者のアドレス) ⇒ これはメールアドレスとする  
   - review
     - isbn (string)
     - message (text)
     - star (int: 0~5)
-    - receiver (受信者のアドレス) ⇒ これはメールアドレスとする  
+    - recipient (受信者のアドレス) ⇒ これはメールアドレスとする  
