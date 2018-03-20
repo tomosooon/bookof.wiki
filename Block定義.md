@@ -11,8 +11,9 @@
   - (reserve)
 - 共通パラメータ
   - index （uniqueなコントラクトのID）
-  - sender （送信者のアドレス）
-  - receiver (受信者のアドレス)
+  - sender （送信者のアドレス） ⇒ これはメールアドレスとする
+  - receiver (受信者のアドレス) ⇒ これはメールアドレスとする
+  - timestamp(date)
 - 個別パラメータ
   - register
     - name : 本の名前（string）
