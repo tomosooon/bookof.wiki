@@ -1,0 +1,10 @@
+- 種類
+  - register
+  - request
+  - accept
+  - review
+  - (delete)
+  - ()
+- 共通パラメーター
+  - sender （送信者のアドレス）
+  - 
