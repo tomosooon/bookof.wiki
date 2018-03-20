@@ -21,8 +21,9 @@
     - uuid : 本のuuid（string）
   - request
     - isbn
-    - from : いつから（date）
+    - fromDate : いつから（date）
   - accept
+    - isbn
     - request_index
   - review
     - isbn (string)
