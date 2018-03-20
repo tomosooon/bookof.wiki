@@ -10,9 +10,9 @@
   - (cancel)
   - (reserve)
 - 共通パラメータ
+  - kind (string, [register,request,accept,review])
   - index （uniqueなコントラクトのID）
   - sender （送信者のアドレス） ⇒ これはメールアドレスとする
-  - receiver (受信者のアドレス) ⇒ これはメールアドレスとする
   - timestamp(date)
 - 個別パラメータ
   - register
@@ -25,7 +25,9 @@
   - accept
     - isbn
     - request_index
+    - receiver (受信者のアドレス) ⇒ これはメールアドレスとする  
   - review
     - isbn (string)
     - message (text)
     - star (int: 0~5)
+    - receiver (受信者のアドレス) ⇒ これはメールアドレスとする  
