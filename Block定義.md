@@ -1,10 +1,29 @@
+チェーンにどういう情報を保存するか
+
 - 種類
   - register
   - request
   - accept
   - review
   - (delete)
-  - ()
-- 共通パラメーター
+  - (reject)
+  - (cancel)
+  - (reserve)
+- 共通パラメータ
+  - index （uniqueなコントラクトのID）
   - sender （送信者のアドレス）
-  - 
+  - receiver (受信者のアドレス)
+- 個別パラメータ
+  - register
+    - name : 本の名前（string）
+    - isbn : 本のisbnコード（string）
+    - uuid : 本のuuid（string）
+  - request
+    - isbn
+    - from : いつから（date）
+  - accept
+    - request_index
+  - review
+    - isbn (string)
+    - message (text)
+    - star (int: 0~5)
