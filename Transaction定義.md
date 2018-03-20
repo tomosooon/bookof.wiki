@@ -34,4 +34,3 @@ http://maehrm.hatenablog.com/entry/20141225/p1
     - isbn (string)
     - message (text)
     - star (int: 0~5)
-    - recipient (受信者のアドレス) ⇒ これはメールアドレスとする  
