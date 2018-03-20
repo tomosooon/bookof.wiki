@@ -25,9 +25,10 @@ http://maehrm.hatenablog.com/entry/20141225/p1
   - request
     - isbn
     - fromDate : いつから（date）
+    - uuid : requestのuuid(string)
   - accept
     - isbn
-    - request_index
+    - request_uuid
     - recipient (受信者のアドレス) ⇒ これはメールアドレスとする  
   - review
     - isbn (string)
