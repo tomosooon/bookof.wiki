@@ -21,14 +21,14 @@ http://maehrm.hatenablog.com/entry/20141225/p1
   - register
     - name : 本の名前（string）
     - isbn : 本のisbnコード（string）
-    - uuid : 本のuuid（string）
+    - book_material_id : 本のuuid（string）
   - request
     - isbn
     - from_date : いつから（date）
-    - uuid : requestのuuid(string)
+    - request_id : requestのuuid(string)
   - accept
     - isbn
-    - request_uuid
+    - request_id
     - recipient (受信者のアドレス) ⇒ これはメールアドレスとする  
   - review
     - isbn (string)
