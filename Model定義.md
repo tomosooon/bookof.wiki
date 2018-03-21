@@ -14,22 +14,21 @@
   - uuid (string)
 - Book 本という概念
   - isbn (string)
+  - reviews ([Reviews])
   - requests ([Request])
+  - bookMaterials ([BookMaterials])
 - Review
   - star (int 1~5)
   - message (text)
   - isbn (string)
   - user (User)
-  - createdAt (timestamp)
 - User
   - email
-  - Reviews ([Review])
   - bookMaterials ([BookMaterial])
 - Request
   - book (Book) いつから借りたいのか
   - user (User)
-  - fromWhen (timestamp)
-  - createdAt (timestamp)
+  - fromDate (timestamp)
 
 
 
