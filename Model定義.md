@@ -20,7 +20,7 @@
 - Review
   - star (int 1~5)
   - message (text)
-  - isbn (string)
+  - book (Book)
   - user (User)
 - User
   - email
