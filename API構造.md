@@ -10,7 +10,7 @@ params
   "sender": "",
   "name": "",
   "isbn": "",
-  "uuid": ""
+  "book_material_id": ""
 }
 
 response
@@ -28,7 +28,7 @@ params
 {
   "sender": "",
   "isbn": "",
-  "uuid": "",
+  "request_id": "",
   "from_date": ""
 }
 
@@ -47,7 +47,7 @@ params
 {
   "sender": "",
   "isbn": "",
-  "request_uuid": "",
+  "request_id": "",
   "recipient": "",
 }
 
