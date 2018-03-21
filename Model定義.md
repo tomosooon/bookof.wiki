@@ -10,11 +10,10 @@
 モデル定義
 - BookMaterial 本のインスタンス
   - user (User) 誰が持っているか
-  - isbn (string)
+  - book (Book)
   - uuid (string)
 - Book 本という概念
   - isbn (string)
-  - reviews ([Review])
   - requests ([Request])
 - Review
   - star (int 1~5)
