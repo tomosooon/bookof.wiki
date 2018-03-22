@@ -1,4 +1,5 @@
 - pip3 install flask==0.12.2
 - pip3 install requests==2.18.4
 - pip3 install -r requirements.txt
+- export CHAIN_FILE=/tmp/data.chain
 - python3 app.py
